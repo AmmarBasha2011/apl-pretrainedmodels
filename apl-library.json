@@ -1,20 +1,20 @@
 {
-  "name": "pretrainedmodels",
-  "package": "pretrainedmodels",
-  "version": "1.0.0",
-  "title": "مكتبة pretrainedmodels — مكتبة pretrainedmodels للغة APL للغة APL",
-  "description": "مكتبة pretrainedmodels للغة APL. كلمات عربية للغة APL تلف حزمة pretrainedmodels.",
-  "entry": "pretrainedmodels_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "pretrainedmodels"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "pretrainedmodels"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-pretrainedmodels"
+ "name": "pretrainedmodels",
+ "package": "pretrainedmodels",
+ "version": "1.0.0",
+ "title": "مكتبة pretrainedmodels للغة APL",
+ "description": "مكتبة pretrainedmodels للغة APL. كلمات عربية للغة APL تلف حزمة pretrainedmodels.",
+ "entry": "pretrainedmodels_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "pretrainedmodels"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "pretrainedmodels"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-pretrainedmodels"
 }
