@@ -3,7 +3,7 @@
  "package": "pretrainedmodels",
  "version": "1.0.0",
  "title": "مكتبة pretrainedmodels للغة APL",
- "description": "مكتبة pretrainedmodels للغة APL. كلمات عربية للغة APL تلف حزمة pretrainedmodels.",
+ "description": "نماذج مدربة مسبقًا بأسماء عربية: البنى والأوزان ومجموعات البيانات.",
  "entry": "pretrainedmodels_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
